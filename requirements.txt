@@ -1,0 +1,6 @@
+chromedriver_autoinstaller
+selenium
+pystyle
+requests
+customtkinter
+pyinstaller>=6.19.0
